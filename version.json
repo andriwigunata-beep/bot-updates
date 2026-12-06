@@ -1,5 +1,5 @@
 {
-  "version": "7.0.6",
-  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.0.6/WallMediaStudio.exe",
-  "changelog": "- Auto Pilot support landscape \n- Fix Rules Flow \n- Auto character story"
+  "version": "7.0.7",
+  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.0.7/WallMediaStudio.exe",
+  "changelog": "- 11 Preset Aransemen Instrumen \n- Sumber Musik Baru \n- Anti-Unusual Activity"
 }
