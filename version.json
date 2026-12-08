@@ -1,5 +1,5 @@
 {
-  "version": "7.2.6",
+  "version": "7.2.7",
   "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.2.6/WallMediaStudio.exe",
-  "changelog": "- Penutup Pop-up Onboarding Google Flow & Anti-Upload di Belakang Modal \n- Dropdown Jam Schedule Lengkap 24 Jam \n- Auto-Schedule Aktif di Status Foto Facebook \n- Mode Faceless Affiliate"
+  "changelog": "- Auto Changes prompt Google Flow \n- Erase Folder"
 }
