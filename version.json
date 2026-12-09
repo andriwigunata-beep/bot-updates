@@ -1,5 +1,5 @@
 {
-  "version": "7.3.7",
-  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.7/WallMediaStudio.exe",
+  "version": "7.3.11",
+  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.11/WallMediaStudio.exe",
   "changelog": "- Tombol baru Bantuan Admin (Link & PIN 6 Digit Sementara untuk bantu setting langsung)\n- Auto-Update anti-timeout dengan Auto-Resume otomatis\n- Penyesuaian model Google Flow terbaru (Nano Banana 3 & Omni 1.2 Flash)"
 }
