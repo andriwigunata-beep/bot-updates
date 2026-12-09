@@ -1,5 +1,9 @@
 {
-  "version": "7.3.5",
-  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.5/WallMediaStudio.exe",
-  "changelog": "- Banana 3 \n- Murottal"
+  "version": "7.3.6",
+  "download_url": "https://pub-xxxx.r2.dev/WallMediaStudio.exe",
+  "mirror_urls": [
+    "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.6/WallMediaStudio.exe"
+  ],
+  "ffmpeg_url": "https://pub-xxxx.r2.dev/ffmpeg.exe",
+  "changelog": "- Auto-Update anti-timeout (Auto-Resume + Multi-Mirror)\n- Ukuran aplikasi jauh lebih ramping (FFmpeg auto-setup 1x)"
 }
