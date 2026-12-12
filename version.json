@@ -1,5 +1,5 @@
 {
-  "version": "7.3.24",
-  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.24/WallMediaStudio.exe",
-  "changelog": "- Tombol baru Bantuan Admin (Link & PIN 6 Digit Sementara untuk bantu setting langsung)\n- Auto-Update anti-timeout dengan Auto-Resume otomatis\n- Penyesuaian model Google Flow terbaru (Nano Banana 3 & Omni 1.2 Flash)"
+  "version": "7.3.29",
+  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.29/WallMediaStudio.exe",
+  "changelog": "-Penyesuaian Tombol dan fungsi pabrik konten \n-Penambahan Gemini TTS ( harus pake api key ) "
 }
