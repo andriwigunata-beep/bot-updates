@@ -1,5 +1,5 @@
 {
-  "version": "7.3.33",
-  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.33/WallMediaStudio.exe",
-  "changelog": "-Penyesuaian Tombol dan fungsi pabrik konten \n-Penambahan Gemini TTS ( harus pake api key ) "
+  "version": "7.3.36",
+  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.36/WallMediaStudio.exe",
+  "changelog": "-Preset Gaya Baru — Podcast / Talkshow (Studio Fleksibel) \n-Perbaikan Total Schedule Threads \n-Pencocokan Multi-Karakter Anti-Spasi & Anti-Bentrok "
 }
