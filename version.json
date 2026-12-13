@@ -1,5 +1,5 @@
 {
-  "version": "7.3.29",
-  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.29/WallMediaStudio.exe",
+  "version": "7.3.33",
+  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.3.33/WallMediaStudio.exe",
   "changelog": "-Penyesuaian Tombol dan fungsi pabrik konten \n-Penambahan Gemini TTS ( harus pake api key ) "
 }
