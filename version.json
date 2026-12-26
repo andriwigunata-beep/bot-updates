@@ -1,5 +1,5 @@
 {
-  "version": "7.4.45",
-  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.4.45/WallMediaStudio.exe",
-  "changelog": "- AI Agent \n- Profil grup \n- Muse AI "
+  "version": "7.4.53",
+  "download_url": "https://github.com/andriwigunata-beep/bot-updates/releases/download/v7.4.53/WallMediaStudio.exe",
+  "changelog": "- Fix upload Instagram \n- Fix Status WhatsApp \n- Tombol Reset Chrome \n- Perlebar Overlay Hook \n- Auto deteksi ExpressVPN"
 }
